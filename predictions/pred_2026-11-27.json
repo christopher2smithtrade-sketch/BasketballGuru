@@ -8803,5 +8803,100 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-11-27",
+  "n": 190,
+  "dnp": 97,
+  "mae": 5.2,
+  "bias": -0.74,
+  "min_mae": 4.21,
+  "brier": 0.2504,
+  "more": {
+   "n": 2,
+   "w": 1
+  },
+  "less": {
+   "n": 5,
+   "w": 2
+  },
+  "tiers": {
+   "D": {
+    "n": 119,
+    "proj": 13.66,
+    "act": 13.36,
+    "err": 4.69
+   },
+   "B+": {
+    "n": 11,
+    "proj": 33.45,
+    "act": 31.91,
+    "err": 7.12
+   },
+   "C": {
+    "n": 33,
+    "proj": 22.79,
+    "act": 21.58,
+    "err": 5.32
+   },
+   "A": {
+    "n": 5,
+    "proj": 39.09,
+    "act": 37.8,
+    "err": 4.68
+   },
+   "B": {
+    "n": 18,
+    "proj": 28.64,
+    "act": 26.72,
+    "err": 7.65
+   },
+   "A+": {
+    "n": 4,
+    "proj": 45.69,
+    "act": 44.25,
+    "err": 3.7
+   }
+  },
+  "vs_dk": {
+   "n": 138,
+   "model": 733.2699999999998,
+   "dk": 716.0,
+   "over": 66,
+   "model_closer": 66,
+   "dk_closer": 71,
+   "ties": 1
+  },
+  "news": {
+   "n": 2,
+   "dk_closer": 1
+  },
+  "verdict": {
+   "n": 1,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "call": "More",
+    "line": 17.5,
+    "pra": 21.69,
+    "act": 26,
+    "won": true
+   },
+   {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "call": "More",
+    "line": 15.5,
+    "pra": 18.71,
+    "act": 10,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
