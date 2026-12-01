@@ -5608,5 +5608,81 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-11-30",
+  "n": 89,
+  "dnp": 44,
+  "mae": 6.18,
+  "bias": 0.58,
+  "min_mae": 5.0,
+  "brier": 0.246,
+  "more": {
+   "n": 0,
+   "w": 0
+  },
+  "less": {
+   "n": 1,
+   "w": 1
+  },
+  "tiers": {
+   "D": {
+    "n": 51,
+    "proj": 12.04,
+    "act": 13.12,
+    "err": 5.89
+   },
+   "B": {
+    "n": 7,
+    "proj": 27.87,
+    "act": 26.29,
+    "err": 5.35
+   },
+   "B+": {
+    "n": 6,
+    "proj": 33.58,
+    "act": 31.83,
+    "err": 9.66
+   },
+   "C": {
+    "n": 20,
+    "proj": 22.64,
+    "act": 23.7,
+    "err": 6.6
+   },
+   "A+": {
+    "n": 2,
+    "proj": 44.59,
+    "act": 39.5,
+    "err": 5.09
+   },
+   "A": {
+    "n": 3,
+    "proj": 39.51,
+    "act": 42.0,
+    "err": 4.02
+   }
+  },
+  "vs_dk": {
+   "n": 53,
+   "model": 297.19,
+   "dk": 299.5,
+   "over": 21,
+   "model_closer": 25,
+   "dk_closer": 28,
+   "ties": 0
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [],
+  "preseason": false
+ }
 }
