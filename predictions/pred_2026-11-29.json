@@ -7986,5 +7986,109 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-11-29",
+  "n": 173,
+  "dnp": 89,
+  "mae": 5.77,
+  "bias": 0.14,
+  "min_mae": 3.95,
+  "brier": 0.2496,
+  "more": {
+   "n": 3,
+   "w": 2
+  },
+  "less": {
+   "n": 2,
+   "w": 1
+  },
+  "tiers": {
+   "C": {
+    "n": 34,
+    "proj": 23.12,
+    "act": 22.47,
+    "err": 6.44
+   },
+   "B+": {
+    "n": 10,
+    "proj": 34.02,
+    "act": 36.5,
+    "err": 6.07
+   },
+   "D": {
+    "n": 105,
+    "proj": 13.68,
+    "act": 14.04,
+    "err": 4.93
+   },
+   "A+": {
+    "n": 4,
+    "proj": 45.92,
+    "act": 47.25,
+    "err": 5.97
+   },
+   "B": {
+    "n": 15,
+    "proj": 28.21,
+    "act": 28.2,
+    "err": 8.03
+   },
+   "A": {
+    "n": 5,
+    "proj": 38.82,
+    "act": 34.6,
+    "err": 11.38
+   }
+  },
+  "vs_dk": {
+   "n": 104,
+   "model": 598.4200000000004,
+   "dk": 620.0,
+   "over": 54,
+   "model_closer": 55,
+   "dk_closer": 47,
+   "ties": 2
+  },
+  "news": {
+   "n": 2,
+   "dk_closer": 1
+  },
+  "verdict": {
+   "n": 1,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "call": "More",
+    "line": 13.5,
+    "pra": 18.61,
+    "act": 8,
+    "won": false
+   },
+   {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "call": "More",
+    "line": 20.5,
+    "pra": 23.94,
+    "act": 32,
+    "won": true
+   },
+   {
+    "name": "Karl-Anthony Towns",
+    "team": "NY",
+    "call": "More",
+    "line": 38.5,
+    "pra": 41.51,
+    "act": 42,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
