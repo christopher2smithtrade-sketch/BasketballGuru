@@ -6349,5 +6349,100 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-01",
+  "n": 137,
+  "dnp": 77,
+  "mae": 5.74,
+  "bias": 0.34,
+  "min_mae": 3.8,
+  "brier": 0.2501,
+  "more": {
+   "n": 2,
+   "w": 0
+  },
+  "less": {
+   "n": 7,
+   "w": 4
+  },
+  "tiers": {
+   "C": {
+    "n": 24,
+    "proj": 23.56,
+    "act": 25.33,
+    "err": 5.51
+   },
+   "D": {
+    "n": 85,
+    "proj": 13.77,
+    "act": 13.95,
+    "err": 5.5
+   },
+   "A": {
+    "n": 4,
+    "proj": 37.54,
+    "act": 42.75,
+    "err": 7.77
+   },
+   "B": {
+    "n": 15,
+    "proj": 28.41,
+    "act": 26.6,
+    "err": 6.29
+   },
+   "B+": {
+    "n": 8,
+    "proj": 33.21,
+    "act": 33.12,
+    "err": 7.02
+   },
+   "A+": {
+    "n": 1,
+    "proj": 46.07,
+    "act": 41.0,
+    "err": 5.07
+   }
+  },
+  "vs_dk": {
+   "n": 80,
+   "model": 513.79,
+   "dk": 505.0,
+   "over": 39,
+   "model_closer": 42,
+   "dk_closer": 38,
+   "ties": 0
+  },
+  "news": {
+   "n": 1,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 1,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Jusuf Nurkic",
+    "team": "UTAH",
+    "call": "More",
+    "line": 25.5,
+    "pra": 30.18,
+    "act": 25,
+    "won": false
+   },
+   {
+    "name": "Andrew Nembhard",
+    "team": "IND",
+    "call": "More",
+    "line": 23.5,
+    "pra": 27.22,
+    "act": 12,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
