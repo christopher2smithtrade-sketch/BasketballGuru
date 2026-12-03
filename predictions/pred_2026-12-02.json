@@ -8812,5 +8812,91 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-02",
+  "n": 188,
+  "dnp": 103,
+  "mae": 6.35,
+  "bias": 1.36,
+  "min_mae": 4.4,
+  "brier": 0.2519,
+  "more": {
+   "n": 1,
+   "w": 0
+  },
+  "less": {
+   "n": 5,
+   "w": 2
+  },
+  "tiers": {
+   "D": {
+    "n": 125,
+    "proj": 13.26,
+    "act": 14.98,
+    "err": 6.1
+   },
+   "C": {
+    "n": 33,
+    "proj": 23.11,
+    "act": 23.39,
+    "err": 6.52
+   },
+   "B": {
+    "n": 16,
+    "proj": 28.12,
+    "act": 27.69,
+    "err": 7.59
+   },
+   "A+": {
+    "n": 3,
+    "proj": 46.16,
+    "act": 53.33,
+    "err": 9.74
+   },
+   "B+": {
+    "n": 7,
+    "proj": 33.98,
+    "act": 34.71,
+    "err": 7.02
+   },
+   "A": {
+    "n": 4,
+    "proj": 38.26,
+    "act": 41.25,
+    "err": 3.97
+   }
+  },
+  "vs_dk": {
+   "n": 103,
+   "model": 728.7500000000007,
+   "dk": 725.5,
+   "over": 55,
+   "model_closer": 58,
+   "dk_closer": 45,
+   "ties": 0
+  },
+  "news": {
+   "n": 1,
+   "dk_closer": 1
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Duncan Robinson",
+    "team": "DET",
+    "call": "More",
+    "line": 15.5,
+    "pra": 18.91,
+    "act": 14,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
