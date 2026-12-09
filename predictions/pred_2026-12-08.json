@@ -1568,5 +1568,91 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-08",
+  "n": 35,
+  "dnp": 16,
+  "mae": 5.13,
+  "bias": -0.46,
+  "min_mae": 4.25,
+  "brier": 0.2468,
+  "more": {
+   "n": 1,
+   "w": 1
+  },
+  "less": {
+   "n": 1,
+   "w": 1
+  },
+  "tiers": {
+   "C": {
+    "n": 7,
+    "proj": 22.68,
+    "act": 28.0,
+    "err": 5.32
+   },
+   "D": {
+    "n": 21,
+    "proj": 13.0,
+    "act": 11.81,
+    "err": 4.12
+   },
+   "B+": {
+    "n": 1,
+    "proj": 35.34,
+    "act": 25.0,
+    "err": 10.34
+   },
+   "B": {
+    "n": 4,
+    "proj": 27.31,
+    "act": 20.0,
+    "err": 8.5
+   },
+   "A": {
+    "n": 1,
+    "proj": 40.01,
+    "act": 46.0,
+    "err": 5.99
+   },
+   "A+": {
+    "n": 1,
+    "proj": 44.72,
+    "act": 50.0,
+    "err": 5.28
+   }
+  },
+  "vs_dk": {
+   "n": 30,
+   "model": 163.75000000000003,
+   "dk": 156.0,
+   "over": 14,
+   "model_closer": 12,
+   "dk_closer": 18,
+   "ties": 0
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Julian Champagnie",
+    "team": "SA",
+    "call": "More",
+    "line": 13.5,
+    "pra": 16.73,
+    "act": 15,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
