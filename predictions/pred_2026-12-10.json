@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-10T10:22:25",
+ "logged_at": "2026-12-10T10:50:40",
  "games": [
   {
    "game_id": "401937107",
@@ -835,14 +835,14 @@
    "fg3m": 2.46,
    "min": 29.5,
    "ref": 17.1,
-   "boost": -0.37,
-   "proxy": 15.5,
+   "boost": -1.37,
+   "proxy": 16.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4706,
-   "var": 54.69
+   "p_over": 0.4666,
+   "var": 56.55
   },
   {
    "pid": "3136195",
@@ -970,14 +970,14 @@
    "fg3m": 1.42,
    "min": 29.7,
    "ref": 21.9,
-   "boost": 0.29,
-   "proxy": 21.5,
+   "boost": 1.29,
+   "proxy": 20.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4802,
-   "var": 66.5
+   "p_over": 0.4845,
+   "var": 64.85
   },
   {
    "pid": "4278572",
@@ -2975,14 +2975,14 @@
    "fg3m": 1.2,
    "min": 29.8,
    "ref": 18.8,
-   "boost": 1.22,
-   "proxy": 17.5,
+   "boost": 2.22,
+   "proxy": 16.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4816,
-   "var": 59.08
+   "p_over": 0.4859,
+   "var": 57.28
   },
   {
    "pid": "5107199",
@@ -3000,14 +3000,14 @@
    "fg3m": 1.76,
    "min": 34.5,
    "ref": 23.5,
-   "boost": 0.5,
-   "proxy": 24.5,
+   "boost": 1.5,
+   "proxy": 23.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4833,
-   "var": 71.87
+   "p_over": 0.4875,
+   "var": 70.3
   },
   {
    "pid": "4395702",
