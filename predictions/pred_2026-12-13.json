@@ -4903,5 +4903,109 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-13",
+  "n": 95,
+  "dnp": 59,
+  "mae": 6.14,
+  "bias": 1.6,
+  "min_mae": 4.36,
+  "brier": 0.2524,
+  "more": {
+   "n": 3,
+   "w": 2
+  },
+  "less": {
+   "n": 1,
+   "w": 1
+  },
+  "tiers": {
+   "D": {
+    "n": 57,
+    "proj": 13.55,
+    "act": 15.33,
+    "err": 5.63
+   },
+   "C": {
+    "n": 20,
+    "proj": 22.89,
+    "act": 23.6,
+    "err": 6.95
+   },
+   "B+": {
+    "n": 4,
+    "proj": 32.39,
+    "act": 33.0,
+    "err": 4.43
+   },
+   "A": {
+    "n": 5,
+    "proj": 39.06,
+    "act": 43.4,
+    "err": 6.22
+   },
+   "B": {
+    "n": 8,
+    "proj": 28.45,
+    "act": 27.38,
+    "err": 6.85
+   },
+   "A+": {
+    "n": 1,
+    "proj": 49.07,
+    "act": 69.0,
+    "err": 19.93
+   }
+  },
+  "vs_dk": {
+   "n": 51,
+   "model": 319.1399999999999,
+   "dk": 335.5,
+   "over": 27,
+   "model_closer": 27,
+   "dk_closer": 24,
+   "ties": 0
+  },
+  "news": {
+   "n": 2,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "call": "More",
+    "line": 24.5,
+    "pra": 28.73,
+    "act": 23,
+    "won": false
+   },
+   {
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "call": "More",
+    "line": 21.5,
+    "pra": 25.01,
+    "act": 29,
+    "won": true
+   },
+   {
+    "name": "Michael Porter Jr.",
+    "team": "NO",
+    "call": "More",
+    "line": 28.5,
+    "pra": 31.91,
+    "act": 36,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
