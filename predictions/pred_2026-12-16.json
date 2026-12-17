@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-17T02:21:14",
+ "logged_at": "2026-12-17T02:50:10",
  "games": [
   {
    "game_id": "401910117",
@@ -80,7 +80,7 @@
    "game_id": "401910129",
    "home": "MIN",
    "away": "LAL",
-   "start_str": "9:30 PM"
+   "start_str": "9:47 PM"
   }
  ],
  "predictions": [
