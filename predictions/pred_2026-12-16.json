@@ -10389,5 +10389,127 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-16",
+  "n": 229,
+  "dnp": 83,
+  "mae": 5.57,
+  "bias": -0.42,
+  "min_mae": 4.33,
+  "brier": 0.2499,
+  "more": {
+   "n": 5,
+   "w": 3
+  },
+  "less": {
+   "n": 2,
+   "w": 1
+  },
+  "tiers": {
+   "D": {
+    "n": 134,
+    "proj": 12.79,
+    "act": 12.75,
+    "err": 4.63
+   },
+   "C": {
+    "n": 47,
+    "proj": 22.88,
+    "act": 22.62,
+    "err": 5.44
+   },
+   "A+": {
+    "n": 4,
+    "proj": 45.77,
+    "act": 44.75,
+    "err": 4.68
+   },
+   "B+": {
+    "n": 13,
+    "proj": 32.62,
+    "act": 35.0,
+    "err": 9.61
+   },
+   "B": {
+    "n": 25,
+    "proj": 27.92,
+    "act": 24.64,
+    "err": 7.97
+   },
+   "A": {
+    "n": 6,
+    "proj": 38.95,
+    "act": 34.83,
+    "err": 9.63
+   }
+  },
+  "vs_dk": {
+   "n": 148,
+   "model": 898.6799999999997,
+   "dk": 900.0,
+   "over": 71,
+   "model_closer": 69,
+   "dk_closer": 79,
+   "ties": 0
+  },
+  "news": {
+   "n": 1,
+   "dk_closer": 1
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "call": "More",
+    "line": 14.5,
+    "pra": 18.77,
+    "act": 19,
+    "won": true
+   },
+   {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "call": "More",
+    "line": 25.5,
+    "pra": 29.21,
+    "act": 23,
+    "won": false
+   },
+   {
+    "name": "Amen Thompson",
+    "team": "HOU",
+    "call": "More",
+    "line": 25.5,
+    "pra": 29.16,
+    "act": 19,
+    "won": false
+   },
+   {
+    "name": "Brice Sensabaugh",
+    "team": "UTAH",
+    "call": "More",
+    "line": 16.5,
+    "pra": 19.78,
+    "act": 26,
+    "won": true
+   },
+   {
+    "name": "Saddiq Bey",
+    "team": "NO",
+    "call": "More",
+    "line": 14.5,
+    "pra": 17.76,
+    "act": 21,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
