@@ -9483,5 +9483,136 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-18",
+  "n": 213,
+  "dnp": 97,
+  "mae": 5.96,
+  "bias": 0.52,
+  "min_mae": 4.7,
+  "brier": 0.2494,
+  "more": {
+   "n": 6,
+   "w": 2
+  },
+  "less": {
+   "n": 7,
+   "w": 5
+  },
+  "tiers": {
+   "C": {
+    "n": 47,
+    "proj": 22.74,
+    "act": 23.06,
+    "err": 6.55
+   },
+   "D": {
+    "n": 124,
+    "proj": 12.84,
+    "act": 13.98,
+    "err": 5.5
+   },
+   "B": {
+    "n": 23,
+    "proj": 28.08,
+    "act": 24.43,
+    "err": 7.8
+   },
+   "A": {
+    "n": 3,
+    "proj": 37.93,
+    "act": 33.67,
+    "err": 6.38
+   },
+   "B+": {
+    "n": 12,
+    "proj": 33.61,
+    "act": 35.83,
+    "err": 4.5
+   },
+   "A+": {
+    "n": 4,
+    "proj": 45.72,
+    "act": 51.75,
+    "err": 6.88
+   }
+  },
+  "vs_dk": {
+   "n": 142,
+   "model": 892.9700000000001,
+   "dk": 884.0,
+   "over": 66,
+   "model_closer": 66,
+   "dk_closer": 75,
+   "ties": 1
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 1,
+   "w": 1
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Brook Lopez",
+    "team": "LAC",
+    "call": "More",
+    "line": 15.5,
+    "pra": 19.96,
+    "act": 13,
+    "won": false
+   },
+   {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "call": "More",
+    "line": 16.5,
+    "pra": 20.73,
+    "act": 23,
+    "won": true
+   },
+   {
+    "name": "Moussa Diabate",
+    "team": "CHA",
+    "call": "More",
+    "line": 20.5,
+    "pra": 24.0,
+    "act": 11,
+    "won": false
+   },
+   {
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "call": "More",
+    "line": 10.5,
+    "pra": 13.87,
+    "act": 18,
+    "won": true
+   },
+   {
+    "name": "Isaiah Joe",
+    "team": "DET",
+    "call": "More",
+    "line": 19.5,
+    "pra": 22.72,
+    "act": 16,
+    "won": false
+   },
+   {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "call": "More",
+    "line": 15.5,
+    "pra": 18.7,
+    "act": 14,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
