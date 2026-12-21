@@ -2,7 +2,7 @@
  "date": "2026-12-20",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-21T00:23:51",
+ "logged_at": "2026-12-21T00:44:43",
  "games": [
   {
    "game_id": "401910149",
@@ -6077,14 +6077,14 @@
    "fg3m": 2.28,
    "min": 32.6,
    "ref": 23.0,
-   "boost": 0.05,
-   "proxy": 23.5,
+   "boost": 1.05,
+   "proxy": 22.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4805,
-   "var": 70.05
+   "p_over": 0.4847,
+   "var": 68.45
   },
   {
    "pid": "4395702",
@@ -6252,14 +6252,14 @@
    "fg3m": 2.85,
    "min": 28.8,
    "ref": 16.2,
-   "boost": -0.42,
-   "proxy": 18.5,
+   "boost": 0.58,
+   "proxy": 17.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.474,
-   "var": 60.72
+   "p_over": 0.4782,
+   "var": 58.95
   },
   {
    "pid": "4397882",
@@ -6482,14 +6482,14 @@
    "fg3m": 1.78,
    "min": 28.8,
    "ref": 22.0,
-   "boost": 1.1,
-   "proxy": 21.5,
+   "boost": 0.1,
+   "proxy": 22.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4842,
-   "var": 66.65
+   "p_over": 0.48,
+   "var": 68.28
   },
   {
    "pid": "5214989",
@@ -6782,14 +6782,14 @@
    "fg3m": 5.29,
    "min": 29.4,
    "ref": 36.1,
-   "boost": 0.67,
-   "proxy": 36.5,
-   "line_src": "avg",
+   "boost": 3.27,
+   "proxy": 33.5,
+   "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4974,
-   "var": 91.48
+   "p_over": 0.4992,
+   "var": 86.86
   },
   {
    "pid": "3213",
@@ -6857,14 +6857,14 @@
    "fg3m": 1.84,
    "min": 31.3,
    "ref": 29.2,
-   "boost": 0.54,
-   "proxy": 29.5,
-   "line_src": "avg",
+   "boost": -1.76,
+   "proxy": 31.5,
+   "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4941,
-   "var": 80.64
+   "p_over": 0.4766,
+   "var": 83.0
   },
   {
    "pid": "4897449",
@@ -6957,14 +6957,14 @@
    "fg3m": 2.95,
    "min": 33.6,
    "ref": 27.0,
-   "boost": -0.36,
-   "proxy": 27.5,
-   "line_src": "avg",
+   "boost": 1.14,
+   "proxy": 25.5,
+   "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4431,
-   "var": 75.49
+   "p_over": 0.4868,
+   "var": 73.7
   },
   {
    "pid": "4897262",
