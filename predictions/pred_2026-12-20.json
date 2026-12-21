@@ -7871,5 +7871,91 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-20",
+  "n": 180,
+  "dnp": 82,
+  "mae": 5.65,
+  "bias": 0.42,
+  "min_mae": 3.74,
+  "brier": 0.2502,
+  "more": {
+   "n": 1,
+   "w": 1
+  },
+  "less": {
+   "n": 6,
+   "w": 3
+  },
+  "tiers": {
+   "C": {
+    "n": 31,
+    "proj": 23.33,
+    "act": 23.9,
+    "err": 6.01
+   },
+   "D": {
+    "n": 112,
+    "proj": 13.36,
+    "act": 13.43,
+    "err": 5.55
+   },
+   "B": {
+    "n": 20,
+    "proj": 27.77,
+    "act": 28.9,
+    "err": 5.62
+   },
+   "B+": {
+    "n": 11,
+    "proj": 33.19,
+    "act": 35.27,
+    "err": 6.29
+   },
+   "A": {
+    "n": 3,
+    "proj": 38.79,
+    "act": 40.67,
+    "err": 3.93
+   },
+   "A+": {
+    "n": 3,
+    "proj": 45.3,
+    "act": 45.0,
+    "err": 5.48
+   }
+  },
+  "vs_dk": {
+   "n": 101,
+   "model": 566.2800000000001,
+   "dk": 540.5,
+   "over": 50,
+   "model_closer": 41,
+   "dk_closer": 59,
+   "ties": 1
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "call": "More",
+    "line": 33.5,
+    "pra": 36.77,
+    "act": 39,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
