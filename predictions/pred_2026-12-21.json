@@ -7836,5 +7836,118 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-21",
+  "n": 177,
+  "dnp": 69,
+  "mae": 5.56,
+  "bias": -0.65,
+  "min_mae": 4.32,
+  "brier": 0.2488,
+  "more": {
+   "n": 4,
+   "w": 1
+  },
+  "less": {
+   "n": 10,
+   "w": 4
+  },
+  "tiers": {
+   "C": {
+    "n": 36,
+    "proj": 22.99,
+    "act": 22.67,
+    "err": 5.36
+   },
+   "D": {
+    "n": 104,
+    "proj": 12.93,
+    "act": 13.05,
+    "err": 4.52
+   },
+   "B": {
+    "n": 19,
+    "proj": 28.01,
+    "act": 26.11,
+    "err": 7.27
+   },
+   "B+": {
+    "n": 11,
+    "proj": 33.31,
+    "act": 29.91,
+    "err": 11.18
+   },
+   "A": {
+    "n": 4,
+    "proj": 38.46,
+    "act": 32.0,
+    "err": 9.29
+   },
+   "A+": {
+    "n": 3,
+    "proj": 45.97,
+    "act": 40.67,
+    "err": 7.38
+   }
+  },
+  "vs_dk": {
+   "n": 102,
+   "model": 670.3299999999998,
+   "dk": 646.0,
+   "over": 44,
+   "model_closer": 49,
+   "dk_closer": 53,
+   "ties": 0
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 2,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Ja Morant",
+    "team": "POR",
+    "call": "More",
+    "line": 28.5,
+    "pra": 32.29,
+    "act": 17,
+    "won": false
+   },
+   {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "call": "More",
+    "line": 16.5,
+    "pra": 20.28,
+    "act": 6,
+    "won": false
+   },
+   {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "call": "More",
+    "line": 22.5,
+    "pra": 25.64,
+    "act": 21,
+    "won": false
+   },
+   {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "call": "More",
+    "line": 9.5,
+    "pra": 12.64,
+    "act": 14,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
