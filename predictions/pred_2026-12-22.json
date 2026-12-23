@@ -2,7 +2,7 @@
  "date": "2026-12-22",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-23T01:24:28",
+ "logged_at": "2026-12-23T01:45:57",
  "games": [
   {
    "game_id": "401910169",
@@ -2135,14 +2135,14 @@
    "fg3m": 1.09,
    "min": 24.0,
    "ref": 14.1,
-   "boost": -0.09,
-   "proxy": 17.5,
+   "boost": 0.91,
+   "proxy": 16.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4747,
-   "var": 58.82
+   "p_over": 0.4789,
+   "var": 57.01
   },
   {
    "pid": "3138160",
