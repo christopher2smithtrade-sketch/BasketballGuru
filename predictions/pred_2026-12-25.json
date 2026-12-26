@@ -3989,5 +3989,91 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-25",
+  "n": 74,
+  "dnp": 24,
+  "mae": 5.61,
+  "bias": -0.74,
+  "min_mae": 4.63,
+  "brier": 0.2479,
+  "more": {
+   "n": 1,
+   "w": 0
+  },
+  "less": {
+   "n": 5,
+   "w": 4
+  },
+  "tiers": {
+   "B": {
+    "n": 9,
+    "proj": 28.75,
+    "act": 24.56,
+    "err": 6.06
+   },
+   "D": {
+    "n": 47,
+    "proj": 12.4,
+    "act": 11.53,
+    "err": 5.19
+   },
+   "C": {
+    "n": 9,
+    "proj": 23.1,
+    "act": 25.22,
+    "err": 6.9
+   },
+   "A+": {
+    "n": 2,
+    "proj": 42.62,
+    "act": 46.5,
+    "err": 3.88
+   },
+   "A": {
+    "n": 4,
+    "proj": 38.49,
+    "act": 36.0,
+    "err": 7.62
+   },
+   "B+": {
+    "n": 3,
+    "proj": 34.24,
+    "act": 36.67,
+    "err": 5.46
+   }
+  },
+  "vs_dk": {
+   "n": 46,
+   "model": 289.39,
+   "dk": 274.0,
+   "over": 20,
+   "model_closer": 18,
+   "dk_closer": 28,
+   "ties": 0
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 2,
+   "w": 2
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Charles Bassey",
+    "team": "GS",
+    "call": "More",
+    "line": 15.5,
+    "pra": 18.93,
+    "act": 4,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
