@@ -6305,5 +6305,118 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-26",
+  "n": 145,
+  "dnp": 58,
+  "mae": 6.28,
+  "bias": 0.33,
+  "min_mae": 4.27,
+  "brier": 0.2465,
+  "more": {
+   "n": 4,
+   "w": 2
+  },
+  "less": {
+   "n": 5,
+   "w": 3
+  },
+  "tiers": {
+   "D": {
+    "n": 91,
+    "proj": 13.43,
+    "act": 12.7,
+    "err": 5.99
+   },
+   "B+": {
+    "n": 5,
+    "proj": 32.49,
+    "act": 38.0,
+    "err": 6.72
+   },
+   "C": {
+    "n": 32,
+    "proj": 23.09,
+    "act": 24.38,
+    "err": 5.86
+   },
+   "A": {
+    "n": 1,
+    "proj": 40.72,
+    "act": 19.0,
+    "err": 21.72
+   },
+   "B": {
+    "n": 15,
+    "proj": 28.26,
+    "act": 31.47,
+    "err": 6.85
+   },
+   "A+": {
+    "n": 1,
+    "proj": 43.15,
+    "act": 63.0,
+    "err": 19.85
+   }
+  },
+  "vs_dk": {
+   "n": 87,
+   "model": 582.4100000000001,
+   "dk": 586.5,
+   "over": 42,
+   "model_closer": 40,
+   "dk_closer": 47,
+   "ties": 0
+  },
+  "news": {
+   "n": 1,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "call": "More",
+    "line": 20.5,
+    "pra": 24.45,
+    "act": 21,
+    "won": true
+   },
+   {
+    "name": "Brook Lopez",
+    "team": "LAC",
+    "call": "More",
+    "line": 15.5,
+    "pra": 18.93,
+    "act": 16,
+    "won": true
+   },
+   {
+    "name": "Deni Avdija",
+    "team": "POR",
+    "call": "More",
+    "line": 37.5,
+    "pra": 40.72,
+    "act": 19,
+    "won": false
+   },
+   {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "call": "More",
+    "line": 22.5,
+    "pra": 25.51,
+    "act": 18,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
