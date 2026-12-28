@@ -9163,5 +9163,121 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-27",
+  "n": 213,
+  "dnp": 64,
+  "mae": 5.66,
+  "bias": -0.05,
+  "min_mae": 4.15,
+  "brier": 0.2496,
+  "more": {
+   "n": 5,
+   "w": 2
+  },
+  "less": {
+   "n": 7,
+   "w": 4
+  },
+  "tiers": {
+   "B": {
+    "n": 25,
+    "proj": 28.35,
+    "act": 26.76,
+    "err": 8.19
+   },
+   "C": {
+    "n": 45,
+    "proj": 22.75,
+    "act": 22.47,
+    "err": 5.32
+   },
+   "B+": {
+    "n": 13,
+    "proj": 33.99,
+    "act": 40.08,
+    "err": 7.3
+   },
+   "D": {
+    "n": 123,
+    "proj": 13.12,
+    "act": 12.85,
+    "err": 5.03
+   },
+   "A": {
+    "n": 7,
+    "proj": 38.22,
+    "act": 37.71,
+    "err": 6.64
+   }
+  },
+  "vs_dk": {
+   "n": 113,
+   "model": 720.44,
+   "dk": 713.5,
+   "over": 55,
+   "model_closer": 58,
+   "dk_closer": 55,
+   "ties": 0
+  },
+  "news": {
+   "n": 1,
+   "dk_closer": 1
+  },
+  "verdict": {
+   "n": 1,
+   "w": 1
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Brayden Burries",
+    "team": "MIL",
+    "call": "More",
+    "line": 20.5,
+    "pra": 25.1,
+    "act": 19,
+    "won": false
+   },
+   {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "call": "More",
+    "line": 16.5,
+    "pra": 20.63,
+    "act": 19,
+    "won": true
+   },
+   {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "call": "More",
+    "line": 26.5,
+    "pra": 30.39,
+    "act": 21,
+    "won": false
+   },
+   {
+    "name": "Marcus Smart",
+    "team": "HOU",
+    "call": "More",
+    "line": 11.5,
+    "pra": 14.59,
+    "act": 3,
+    "won": false
+   },
+   {
+    "name": "Brook Lopez",
+    "team": "LAC",
+    "call": "More",
+    "line": 18.5,
+    "pra": 21.52,
+    "act": 32,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
