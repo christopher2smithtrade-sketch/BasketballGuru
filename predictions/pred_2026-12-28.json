@@ -3145,5 +3145,85 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-28",
+  "n": 71,
+  "dnp": 21,
+  "mae": 5.95,
+  "bias": -0.01,
+  "min_mae": 4.16,
+  "brier": 0.2498,
+  "more": {
+   "n": 1,
+   "w": 1
+  },
+  "less": {
+   "n": 1,
+   "w": 0
+  },
+  "tiers": {
+   "B+": {
+    "n": 5,
+    "proj": 33.42,
+    "act": 28.2,
+    "err": 6.28
+   },
+   "D": {
+    "n": 44,
+    "proj": 13.55,
+    "act": 13.11,
+    "err": 5.78
+   },
+   "C": {
+    "n": 12,
+    "proj": 22.96,
+    "act": 27.0,
+    "err": 7.48
+   },
+   "B": {
+    "n": 7,
+    "proj": 28.54,
+    "act": 29.0,
+    "err": 5.45
+   },
+   "A": {
+    "n": 3,
+    "proj": 39.48,
+    "act": 37.0,
+    "err": 2.97
+   }
+  },
+  "vs_dk": {
+   "n": 47,
+   "model": 326.77000000000004,
+   "dk": 329.5,
+   "over": 23,
+   "model_closer": 24,
+   "dk_closer": 23,
+   "ties": 0
+  },
+  "news": {
+   "n": 1,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Brandon Williams",
+    "team": "GS",
+    "call": "More",
+    "line": 16.5,
+    "pra": 19.85,
+    "act": 44,
+    "won": true
+   }
+  ],
+  "preseason": false
+ }
 }
