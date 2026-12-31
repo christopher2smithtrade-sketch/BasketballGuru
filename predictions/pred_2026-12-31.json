@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-31T21:51:32",
+ "logged_at": "2026-12-31T22:17:58",
  "games": [
   {
    "game_id": "401910226",
@@ -4604,14 +4604,14 @@
    "fg3m": 1.66,
    "min": 24.6,
    "ref": 18.1,
-   "boost": -1.82,
-   "proxy": 20.5,
+   "boost": -2.82,
+   "proxy": 21.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4688,
-   "var": 64.27
+   "p_over": 0.4648,
+   "var": 65.93
   },
   {
    "pid": "4712862",
@@ -6354,14 +6354,14 @@
    "fg3m": 2.25,
    "min": 33.5,
    "ref": 28.3,
-   "boost": 0.59,
-   "proxy": 26.5,
+   "boost": 1.59,
+   "proxy": 25.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4848,
-   "var": 75.29
+   "p_over": 0.489,
+   "var": 73.77
   },
   {
    "pid": "4888725",
