@@ -4707,5 +4707,91 @@
    "grade": "OUT",
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-30",
+  "n": 102,
+  "dnp": 44,
+  "mae": 5.59,
+  "bias": 0.11,
+  "min_mae": 4.08,
+  "brier": 0.2497,
+  "more": {
+   "n": 1,
+   "w": 0
+  },
+  "less": {
+   "n": 3,
+   "w": 1
+  },
+  "tiers": {
+   "D": {
+    "n": 61,
+    "proj": 13.05,
+    "act": 12.67,
+    "err": 4.89
+   },
+   "C": {
+    "n": 22,
+    "proj": 22.34,
+    "act": 21.73,
+    "err": 7.03
+   },
+   "B": {
+    "n": 11,
+    "proj": 28.76,
+    "act": 31.0,
+    "err": 6.42
+   },
+   "B+": {
+    "n": 3,
+    "proj": 32.69,
+    "act": 42.33,
+    "err": 9.65
+   },
+   "A": {
+    "n": 4,
+    "proj": 38.82,
+    "act": 39.25,
+    "err": 2.49
+   },
+   "A+": {
+    "n": 1,
+    "proj": 43.33,
+    "act": 36.0,
+    "err": 7.33
+   }
+  },
+  "vs_dk": {
+   "n": 62,
+   "model": 373.3299999999999,
+   "dk": 364.0,
+   "over": 30,
+   "model_closer": 29,
+   "dk_closer": 33,
+   "ties": 0
+  },
+  "news": {
+   "n": 0,
+   "dk_closer": 0
+  },
+  "verdict": {
+   "n": 0,
+   "w": 0
+  },
+  "partial": false,
+  "games_left": 0,
+  "top_more": [
+   {
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "call": "More",
+    "line": 39.5,
+    "pra": 43.33,
+    "act": 36,
+    "won": false
+   }
+  ],
+  "preseason": false
+ }
 }
