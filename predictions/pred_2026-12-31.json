@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-31T22:17:58",
+ "logged_at": "2026-12-31T22:40:45",
  "games": [
   {
    "game_id": "401910226",
@@ -3804,14 +3804,14 @@
    "fg3m": 0.39,
    "min": 28.1,
    "ref": 17.8,
-   "boost": 1.16,
-   "proxy": 17.5,
-   "line_src": "avg",
+   "boost": -0.54,
+   "proxy": 19.5,
+   "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.5507,
-   "var": 62.37
+   "p_over": 0.4744,
+   "var": 62.62
   },
   {
    "pid": "5142620",
@@ -3979,14 +3979,14 @@
    "fg3m": 1.23,
    "min": 29.7,
    "ref": 18.3,
-   "boost": -1.13,
-   "proxy": 17.5,
+   "boost": -0.13,
+   "proxy": 16.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4692,
-   "var": 58.61
+   "p_over": 0.4733,
+   "var": 56.8
   },
   {
    "pid": "4709131",
@@ -4369,14 +4369,14 @@
    "fg3m": 2.56,
    "min": 31.2,
    "ref": 22.0,
-   "boost": 0.59,
-   "proxy": 23.5,
+   "boost": 1.59,
+   "proxy": 22.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4831,
-   "var": 70.14
+   "p_over": 0.4873,
+   "var": 68.55
   },
   {
    "pid": "4702670",
@@ -4519,14 +4519,14 @@
    "fg3m": 0.35,
    "min": 27.1,
    "ref": 20.8,
-   "boost": -0.24,
-   "proxy": 22.5,
+   "boost": 0.76,
+   "proxy": 21.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4784,
-   "var": 68.22
+   "p_over": 0.4826,
+   "var": 66.59
   },
   {
    "pid": "3150844",
@@ -6554,14 +6554,14 @@
    "fg3m": 0.98,
    "min": 23.5,
    "ref": 17.3,
-   "boost": -2.55,
-   "proxy": 19.5,
+   "boost": -1.55,
+   "proxy": 18.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4641,
-   "var": 62.24
+   "p_over": 0.4681,
+   "var": 60.5
   },
   {
    "pid": "4066268",
@@ -6759,14 +6759,14 @@
    "fg3m": 2.46,
    "min": 36.9,
    "ref": 35.4,
-   "boost": 0.44,
-   "proxy": 34.5,
+   "boost": 1.44,
+   "proxy": 33.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4873,
-   "var": 87.94
+   "p_over": 0.4913,
+   "var": 86.58
   },
   {
    "pid": "2528426",
@@ -6859,14 +6859,14 @@
    "fg3m": 1.83,
    "min": 34.3,
    "ref": 21.6,
-   "boost": 0.03,
-   "proxy": 21.5,
-   "line_src": "avg",
+   "boost": -1.87,
+   "proxy": 23.5,
+   "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4852,
-   "var": 66.69
+   "p_over": 0.4712,
+   "var": 69.71
   },
   {
    "pid": "4897943",
@@ -6959,14 +6959,14 @@
    "fg3m": 1.8,
    "min": 35.1,
    "ref": 38.2,
-   "boost": 0.48,
-   "proxy": 38.5,
+   "boost": 1.48,
+   "proxy": 37.5,
    "line_src": "DK",
    "news": false,
    "rookie": false,
    "returner": false,
-   "p_over": 0.4887,
-   "var": 93.83
+   "p_over": 0.4926,
+   "var": 92.53
   },
   {
    "pid": "4432808",
